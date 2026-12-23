@@ -1,0 +1,11 @@
+GET http://127.0.0.1:8000/health
+
+###
+POST http://127.0.0.1:8000/api/orders
+Content-Type: application/json
+Idempotency-Key: k1
+
+{"restaurant_id":"rest_1","total":250}
+
+###
+POST http://127.0.0.1:8000/api/eval/actors
